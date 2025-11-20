@@ -1,0 +1,184 @@
+{
+  "metadata": {
+    "title": "AWS AI Practitioner Exam - Service FAQs",
+    "description": "FAQ resources organized by priority tier for AWS AI Practitioner certification",
+    "created": "2025-11-18"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "name": "Critical Services",
+      "description": "Tier 1: Critical Services - Spend 60-70% of FAQ reading time",
+      "services": [
+        {
+          "name": "Amazon Bedrock",
+          "category": "Generative AI & Foundation Models",
+          "url": "https://aws.amazon.com/bedrock/faqs/",
+          "slug": "bedrock",
+          "notes": "Read completely (2-3 times if needed)"
+        },
+        {
+          "name": "Amazon SageMaker",
+          "category": "Generative AI & Foundation Models",
+          "url": "https://aws.amazon.com/sagemaker/faqs/",
+          "slug": "sagemaker",
+          "notes": "Focus on: training, deployment, monitoring, Clarify, Ground Truth, Canvas, JumpStart"
+        },
+        {
+          "name": "Amazon Q",
+          "category": "Generative AI & Foundation Models",
+          "url": "https://aws.amazon.com/q/faqs/",
+          "slug": "amazon-q",
+          "notes": "Read completely"
+        },
+        {
+          "name": "Amazon Q Developer",
+          "category": "Generative AI & Foundation Models",
+          "url": "https://aws.amazon.com/q/developer/faqs/",
+          "slug": "amazon-q-developer",
+          "notes": "Developer-specific features"
+        },
+        {
+          "name": "Amazon Q Business",
+          "category": "Generative AI & Foundation Models",
+          "url": "https://aws.amazon.com/q/business/faqs/",
+          "slug": "amazon-q-business",
+          "notes": "Business-specific features"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "name": "High Priority Services",
+      "description": "Tier 2: High Priority Services - Spend 20-30% of FAQ reading time",
+      "services": [
+        {
+          "name": "Amazon Comprehend",
+          "category": "Natural Language Processing (NLP)",
+          "url": "https://aws.amazon.com/comprehend/faqs/",
+          "slug": "comprehend",
+          "notes": "Read first 15-20 questions"
+        },
+        {
+          "name": "Amazon Translate",
+          "category": "Natural Language Processing (NLP)",
+          "url": "https://aws.amazon.com/translate/faqs/",
+          "slug": "translate",
+          "notes": "Focus on use cases and differentiators"
+        },
+        {
+          "name": "Amazon Lex",
+          "category": "Natural Language Processing (NLP)",
+          "url": "https://aws.amazon.com/lex/faqs/",
+          "slug": "lex",
+          "notes": "Conversational AI use cases"
+        },
+        {
+          "name": "Amazon Polly",
+          "category": "Speech Services",
+          "url": "https://aws.amazon.com/polly/faqs/",
+          "slug": "polly",
+          "notes": "Text-to-speech capabilities"
+        },
+        {
+          "name": "Amazon Transcribe",
+          "category": "Speech Services",
+          "url": "https://aws.amazon.com/transcribe/faqs/",
+          "slug": "transcribe",
+          "notes": "Speech-to-text capabilities"
+        },
+        {
+          "name": "Amazon Rekognition",
+          "category": "Computer Vision",
+          "url": "https://aws.amazon.com/rekognition/faqs/",
+          "slug": "rekognition",
+          "notes": "Image and video analysis"
+        },
+        {
+          "name": "Amazon Textract",
+          "category": "Computer Vision",
+          "url": "https://aws.amazon.com/textract/faqs/",
+          "slug": "textract",
+          "notes": "Document text extraction"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "name": "Medium Priority Services",
+      "description": "Tier 3: Medium Priority Services - Spend 10% of FAQ reading time",
+      "services": [
+        {
+          "name": "Amazon SageMaker Feature Store",
+          "category": "Machine Learning Operations",
+          "url": "https://aws.amazon.com/sagemaker/feature-store/faqs/",
+          "slug": "sagemaker-feature-store",
+          "notes": "Skim for main use cases"
+        },
+        {
+          "name": "Amazon Augmented AI (A2I)",
+          "category": "Machine Learning Operations",
+          "url": "https://aws.amazon.com/augmented-ai/faqs/",
+          "slug": "augmented-ai",
+          "notes": "Human review workflows"
+        },
+        {
+          "name": "AWS DeepRacer",
+          "category": "Machine Learning Operations",
+          "url": "https://aws.amazon.com/deepracer/faqs/",
+          "slug": "deepracer",
+          "notes": "Reinforcement learning"
+        },
+        {
+          "name": "Amazon Personalize",
+          "category": "Specialized AI Services",
+          "url": "https://aws.amazon.com/personalize/faqs/",
+          "slug": "personalize",
+          "notes": "Recommendation systems"
+        },
+        {
+          "name": "Amazon Forecast",
+          "category": "Specialized AI Services",
+          "url": "https://aws.amazon.com/forecast/faqs/",
+          "slug": "forecast",
+          "notes": "Time series forecasting"
+        },
+        {
+          "name": "Amazon Fraud Detector",
+          "category": "Specialized AI Services",
+          "url": "https://aws.amazon.com/fraud-detector/faqs/",
+          "slug": "fraud-detector",
+          "notes": "Fraud detection use cases"
+        },
+        {
+          "name": "Amazon Kendra",
+          "category": "Specialized AI Services",
+          "url": "https://aws.amazon.com/kendra/faqs/",
+          "slug": "kendra",
+          "notes": "Enterprise search"
+        },
+        {
+          "name": "Amazon Lookout for Metrics",
+          "category": "Specialized AI Services",
+          "url": "https://aws.amazon.com/lookout-for-metrics/faqs/",
+          "slug": "lookout-for-metrics",
+          "notes": "Anomaly detection in metrics"
+        },
+        {
+          "name": "Amazon Lookout for Vision",
+          "category": "Specialized AI Services",
+          "url": "https://aws.amazon.com/lookout-for-vision/faqs/",
+          "slug": "lookout-for-vision",
+          "notes": "Industrial defect detection"
+        },
+        {
+          "name": "Amazon Lookout for Equipment",
+          "category": "Specialized AI Services",
+          "url": "https://aws.amazon.com/lookout-for-equipment/faqs/",
+          "slug": "lookout-for-equipment",
+          "notes": "Equipment anomaly detection"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Additional dependencies for Playwright-based fetcher
+# Install with: pip install -r requirements-playwright.txt
+# Then run: playwright install chromium
+
+# Include base requirements
+-r requirements.txt
+
+# Playwright for browser automation
+playwright>=1.40.0
